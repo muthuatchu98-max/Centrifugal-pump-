@@ -1,0 +1,8 @@
+{
+  "name": "Civil & Hydraulics Engineering Virtual Laboratory",
+  "description": "Interactive undergraduate and diploma virtual laboratory simulating the Characteristics of a Centrifugal Pump with live test rig schematic, mathematical operating-point model, scientific calculations, characteristic curves, and printable student lab reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
